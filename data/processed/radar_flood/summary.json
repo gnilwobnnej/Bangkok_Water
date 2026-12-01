@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T12:02:49Z",
+  "generated": "2026-12-01T19:45:19Z",
   "method": {
     "water_db": -18.0,
     "change_db": -3.0,
@@ -266,6 +266,19 @@
       "baseline_scenes": 6,
       "flooded_km2": 59.07073211669922,
       "flooded_km2_bangkok": 15.327829360961914,
+      "coverage_pct": 100.0,
+      "coverage_pct_bangkok": 100.0
+    },
+    {
+      "date": "2026-11-30",
+      "direction": "DESCENDING",
+      "orbit": 62,
+      "baseline": "seasonal",
+      "baseline_from": "2025-11-09",
+      "baseline_to": "2025-12-22",
+      "baseline_scenes": 10,
+      "flooded_km2": 54.094200134277344,
+      "flooded_km2_bangkok": 13.555902481079102,
       "coverage_pct": 100.0,
       "coverage_pct_bangkok": 100.0
     }
@@ -709,7 +722,15 @@
     },
     {
       "date": "2026-11-30",
-      "mm": 5.7
+      "mm": 5.6
+    },
+    {
+      "date": "2026-12-01",
+      "mm": 0.2
+    },
+    {
+      "date": "2026-12-02",
+      "mm": 0.5
     }
   ],
   "rainfall_source": "Open-Meteo weather-model estimate at 13.8N 100.75E",
@@ -1263,6 +1284,11 @@
       "date": "2026-11-30",
       "m3s": 1335.6,
       "normal_m3s": 1478.5
+    },
+    {
+      "date": "2026-12-01",
+      "m3s": 1305.17,
+      "normal_m3s": 1447.6
     }
   ],
   "river_source": "GloFAS river model via the Open-Meteo Flood API, Chao Phraya at Nonthaburi (13.825N 100.475E); normal = 1996-2025 median for the date"
