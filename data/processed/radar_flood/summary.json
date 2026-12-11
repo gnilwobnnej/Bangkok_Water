@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T17:07:28Z",
+  "generated": "2026-12-11T18:32:08Z",
   "method": {
     "water_db": -18.0,
     "change_db": -3.0,
@@ -792,7 +792,11 @@
     },
     {
       "date": "2026-12-11",
-      "mm": 1.0
+      "mm": 1.3
+    },
+    {
+      "date": "2026-12-12",
+      "mm": 0.3
     }
   ],
   "rainfall_source": "Open-Meteo weather-model estimate at 13.8N 100.75E",
