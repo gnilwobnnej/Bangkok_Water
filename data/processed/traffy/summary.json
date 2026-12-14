@@ -1041,13 +1041,13 @@
     },
     {
       "year": 2026,
-      "flood_reports": 29913,
+      "flood_reports": 30130,
       "flood_reports_text_model": 0,
       "storm_flood_reports": 16952,
       "storm_days": 24,
-      "other_reports": 382164,
+      "other_reports": 389436,
       "flooded_cells": 11684,
-      "dry_cells": 19575,
+      "dry_cells": 19888,
       "test_year": true
     }
   ]
