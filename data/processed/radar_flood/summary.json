@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T21:59:31Z",
+  "generated": "2026-12-16T13:40:21Z",
   "method": {
     "water_db": -18.0,
     "change_db": -3.0,
@@ -825,7 +825,7 @@
     },
     {
       "date": "2026-12-16",
-      "mm": 0.2
+      "mm": 0.7
     }
   ],
   "rainfall_source": "Open-Meteo weather-model estimate at 13.8N 100.75E",
@@ -1454,6 +1454,11 @@
       "date": "2026-12-15",
       "m3s": 371.39,
       "normal_m3s": 1176.1
+    },
+    {
+      "date": "2026-12-16",
+      "m3s": 363.75,
+      "normal_m3s": 1165.2
     }
   ],
   "river_source": "GloFAS river model via the Open-Meteo Flood API, Chao Phraya at Nonthaburi (13.825N 100.475E); normal = 1996-2025 median for the date"
