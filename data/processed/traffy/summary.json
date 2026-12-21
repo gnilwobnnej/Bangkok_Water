@@ -992,6 +992,12 @@
       "flood_reports": 411,
       "rain_mm": 13.9,
       "rain_day_before_mm": 24.2
+    },
+    {
+      "date": "2026-12-10",
+      "flood_reports": 83,
+      "rain_mm": 26.3,
+      "rain_day_before_mm": 1.0
     }
   ],
   "years": [
@@ -1041,13 +1047,13 @@
     },
     {
       "year": 2026,
-      "flood_reports": 30130,
+      "flood_reports": 30219,
       "flood_reports_text_model": 0,
-      "storm_flood_reports": 16952,
-      "storm_days": 24,
-      "other_reports": 389436,
-      "flooded_cells": 11684,
-      "dry_cells": 19888,
+      "storm_flood_reports": 17035,
+      "storm_days": 25,
+      "other_reports": 396666,
+      "flooded_cells": 11728,
+      "dry_cells": 20195,
       "test_year": true
     }
   ]
