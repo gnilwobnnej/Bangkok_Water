@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T09:21:04Z",
+  "generated": "2026-12-26T08:55:35Z",
   "method": {
     "water_db": -18.0,
     "change_db": -3.0,
@@ -344,6 +344,19 @@
       "baseline_scenes": 6,
       "flooded_km2": 21.827133178710938,
       "flooded_km2_bangkok": 5.625653266906738,
+      "coverage_pct": 100.0,
+      "coverage_pct_bangkok": 100.0
+    },
+    {
+      "date": "2026-12-24",
+      "direction": "DESCENDING",
+      "orbit": 62,
+      "baseline": "seasonal",
+      "baseline_from": "2025-12-03",
+      "baseline_to": "2026-01-15",
+      "baseline_scenes": 12,
+      "flooded_km2": 32.41176986694336,
+      "flooded_km2_bangkok": 6.191379070281982,
       "coverage_pct": 100.0,
       "coverage_pct_bangkok": 100.0
     }
@@ -887,7 +900,11 @@
     },
     {
       "date": "2026-12-25",
-      "mm": 0.2
+      "mm": 0.1
+    },
+    {
+      "date": "2026-12-26",
+      "mm": 0.0
     }
   ],
   "rainfall_source": "Open-Meteo weather-model estimate at 13.8N 100.75E",
@@ -1566,6 +1583,11 @@
       "date": "2026-12-25",
       "m3s": 305.9,
       "normal_m3s": 1089.5
+    },
+    {
+      "date": "2026-12-26",
+      "m3s": 299.61,
+      "normal_m3s": 1080.2
     }
   ],
   "river_source": "GloFAS river model via the Open-Meteo Flood API, Chao Phraya at Nonthaburi (13.825N 100.475E); normal = 1996-2025 median for the date"
